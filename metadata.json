@@ -1,0 +1,6 @@
+{
+  "name": "CALORIES BURNED COUNTER",
+  "description": "Aplicación de seguimiento en tiempo real en Google Maps para calcular las kilocalorías quemadas al caminar o trotar de un punto A a un punto B, considerando pendientes, temperatura ambiental, sexo, edad y peso.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
